@@ -1,0 +1,94 @@
+.table-outer {
+  width: 100vw;
+  width: 1300px;
+}
+
+.table-scroll {
+  height: 500px;
+  overflow-y: auto; 
+  overflow-x: auto; 
+  position: relative;
+  min-width: max-content;
+  border: 1px solid #ccc;
+}
+
+.table-inner {
+  position: relative;
+  width: max-content;
+}
+
+.table-header {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #ab8e8e;
+}
+
+.table-row {
+  display: flex;
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 40px;
+  align-items: center;
+}
+
+.table-cell {
+  min-width: 100px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  background: rgb(161, 189, 140);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 0;
+}
+
+.header-cell {
+  font-weight: bold;
+  background: #ab8e8e;
+}
+
+
+.sticky-right {
+  position: sticky;
+  z-index: 5;
+  background: #ab8e8e;
+}
+
+.sticky-left {
+  position: sticky;
+  z-index: 5;
+  background: #ab8e8e;
+}
+
+.table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 2px solid #444;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+
+
+
+/* .table-cell.sticky-left:nth-child(1) {
+  left: 0;
+  z-index: 6;
+}
+.table-cell.sticky-left:nth-child(2) {
+  left: 120px; 
+  z-index: 6;
+}
+
+.table-cell.sticky-right:nth-last-child(2) {
+  right: 120px;
+  z-index: 6;
+}
+.table-cell.sticky-right:nth-last-child(1) {
+  right: 0;
+  z-index: 6;
+} */
